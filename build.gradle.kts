@@ -20,7 +20,11 @@ repositories {
 }
 
 dependencies {
+    implementation(platform("org.springframework.ai:spring-ai-bom:1.1.0-M3"))
+
     implementation("org.springframework.boot:spring-boot-starter")
+    implementation("org.springframework.ai:spring-ai-starter-mcp-server")
+    implementation("org.springframework:spring-web")
     implementation("org.jetbrains.kotlin:kotlin-reflect")
     testImplementation("org.springframework.boot:spring-boot-starter-test")
     testImplementation("org.jetbrains.kotlin:kotlin-test-junit5")
